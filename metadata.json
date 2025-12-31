@@ -1,0 +1,5 @@
+{
+  "name": "Hypnotic Gaze Generator",
+  "description": "Generate hypnotic, Makima-style anime eyes using Gemini's image generation capabilities. Customize color, style, and expression.",
+  "requestFramePermissions": []
+}
